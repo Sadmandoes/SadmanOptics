@@ -1,0 +1,6 @@
+node_modules
+dist
+reference/
+.scratch/
+*.log
+.DS_Store
